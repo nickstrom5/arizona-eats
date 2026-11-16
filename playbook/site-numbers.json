@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-03",
+ "generated": "2026-11-16",
  "domain": "https://nickstrom5.github.io/arizona-eats",
- "restaurants": 16994,
- "places_incl_hidden": 17869,
+ "restaurants": 17019,
+ "places_incl_hidden": 17903,
  "towns": 214,
  "counties": 15,
- "on_an_official_list": 12076,
+ "on_an_official_list": 12113,
  "hand_checked_on_a_guide": 80,
  "golden_plate": 94,
  "guide_sonoran_dog": 19,
@@ -25,9 +25,9 @@
  "inspection_ratings": 994,
  "inspection_bands": {
   "Mohave County": {
-   "Satisfactory": 193,
+   "Satisfactory": 194,
    "Excellent": 275,
-   "Needs Improvement": 28
+   "Needs Improvement": 27
   },
   "Pinal County": {
    "Excellent": 440,
@@ -39,10 +39,10 @@
   "moh": "2026-09-30",
   "pin": "2026-10-15"
  },
- "permits_updated": "2026-11-03",
+ "permits_updated": "2026-11-16",
  "city_pages": {
   "Phoenix": {
-   "restaurants": 3765,
+   "restaurants": 3773,
    "listed": 25,
    "sonoran_dog": 2,
    "sonoran": 7,
@@ -70,7 +70,7 @@
    "inspection_bands": {}
   },
   "Scottsdale": {
-   "restaurants": 1170,
+   "restaurants": 1173,
    "listed": 6,
    "sonoran_dog": 0,
    "sonoran": 1,
@@ -155,72 +155,72 @@
    "gzip": 7004
   },
   "data/core.json": {
-   "raw": 1548158,
-   "gzip": 268855
+   "raw": 1550538,
+   "gzip": 269285
   },
   "data/detail-apache-county.json": {
    "raw": 2510,
-   "gzip": 848
+   "gzip": 849
   },
   "data/detail-cochise-county.json": {
-   "raw": 14419,
-   "gzip": 4040
+   "raw": 14501,
+   "gzip": 4075
   },
   "data/detail-coconino-county.json": {
-   "raw": 26063,
-   "gzip": 6933
+   "raw": 26219,
+   "gzip": 6973
   },
   "data/detail-gila-county.json": {
    "raw": 6165,
-   "gzip": 1766
+   "gzip": 1764
   },
   "data/detail-graham-county.json": {
    "raw": 3307,
-   "gzip": 1093
+   "gzip": 1091
   },
   "data/detail-greenlee-county.json": {
    "raw": 429,
-   "gzip": 207
+   "gzip": 206
   },
   "data/detail-la-paz-county.json": {
    "raw": 2942,
-   "gzip": 921
+   "gzip": 918
   },
   "data/detail-maricopa-county.json": {
-   "raw": 1189440,
-   "gzip": 218232
+   "raw": 1193639,
+   "gzip": 218897
   },
   "data/detail-mohave-county.json": {
-   "raw": 107327,
-   "gzip": 11995
+   "raw": 107690,
+   "gzip": 11997
   },
   "data/detail-navajo-county.json": {
-   "raw": 12764,
-   "gzip": 3488
+   "raw": 12846,
+   "gzip": 3509
   },
   "data/detail-pima-county.json": {
-   "raw": 188127,
-   "gzip": 38582
+   "raw": 188338,
+   "gzip": 38640
   },
   "data/detail-pinal-county.json": {
-   "raw": 86160,
-   "gzip": 12374
+   "raw": 86162,
+   "gzip": 12378
   },
   "data/detail-santa-cruz-county.json": {
    "raw": 4806,
-   "gzip": 1500
+   "gzip": 1499
   },
   "data/detail-yavapai-county.json": {
-   "raw": 35131,
-   "gzip": 9514
+   "raw": 35320,
+   "gzip": 9573
   },
   "data/detail-yuma-county.json": {
-   "raw": 17735,
-   "gzip": 4571
+   "raw": 17770,
+   "gzip": 4584
   },
   "data/ids.json": {
-   "raw": 220950,
-   "gzip": 128092
+   "raw": 221275,
+   "gzip": 128276
   }
  }
 }

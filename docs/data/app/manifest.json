@@ -1,62 +1,62 @@
 {
  "schema": 1,
- "version": "2026-11-03.1",
- "records_through": "2026-11-03",
- "published": "2026-11-03T18:09:07Z",
+ "version": "2026-11-16.1",
+ "records_through": "2026-11-16",
+ "published": "2026-11-16T13:32:16Z",
  "min_app_build": 1,
  "files": {
   "detail-eastern-arizona": {
-   "path": "detail-eastern-arizona-b3d399b73e04.json",
-   "sha256": "b3d399b73e0407baf1a5a8c96401a0a2064ef4fb23389ba7dcaf9ebc0897f4c1",
+   "path": "detail-eastern-arizona-53b7d2bb1b74.json",
+   "sha256": "53b7d2bb1b74fc7e1d8a05f6ade62755f4c299e043ca792f4aa5ec6f682fd884",
    "bytes": 11067,
    "rows": 186
   },
   "detail-northern-arizona": {
-   "path": "detail-northern-arizona-276ab599470a.json",
-   "sha256": "276ab599470a022f6d80e45d59e309639991ee4864d03b345565b6398e2e906f",
-   "bytes": 82222,
-   "rows": 1272
+   "path": "detail-northern-arizona-14627f29624b.json",
+   "sha256": "14627f29624b67ad33aef550caffefa3ec2608d86e1be1044b1a98aa09110329",
+   "bytes": 82666,
+   "rows": 1273
   },
   "detail-phoenix-central-arizona": {
-   "path": "detail-phoenix-central-arizona-572a7aef7218.json",
-   "sha256": "572a7aef7218da04262ad81c4fc6107bff0edb8af177b247424268f691b99554",
-   "bytes": 1348755,
-   "rows": 12245
+   "path": "detail-phoenix-central-arizona-32c00738e3e7.json",
+   "sha256": "32c00738e3e79cb073680b7ef01e15cad4c7e7dd9d944f14095fe242d311bed5",
+   "bytes": 1350294,
+   "rows": 12279
   },
   "detail-tucson-southern-arizona": {
-   "path": "detail-tucson-southern-arizona-15c5a7121807.json",
-   "sha256": "15c5a71218078deb4a67f0e78d840cf2a1e2d94aa46f791654380c9317505172",
-   "bytes": 326316,
-   "rows": 3277
+   "path": "detail-tucson-southern-arizona-0eb18df8cb1d.json",
+   "sha256": "0eb18df8cb1d9e883cac6fc8d99e7418ceedaa8a32817563913483049b41b54e",
+   "bytes": 326683,
+   "rows": 3278
   },
   "detail-western-arizona": {
-   "path": "detail-western-arizona-ee5c1b9cbfd6.json",
-   "sha256": "ee5c1b9cbfd6317ad630e3495f9a4f4c04c1db60ba285926aeaa47942255cb54",
-   "bytes": 127880,
+   "path": "detail-western-arizona-b4d19205a4f8.json",
+   "sha256": "b4d19205a4f8fb2ec7a22742b373ea8421c9ed5636bbda003a9d0e3a8b7d05bc",
+   "bytes": 127944,
    "rows": 733
   },
   "places": {
-   "path": "places-927c678f1359.json",
-   "sha256": "927c678f13590aa4af98e732f502f0908dc3cd2f7da7744ae785dcf70a7f87a7",
-   "bytes": 2921417,
-   "rows": 17869
+   "path": "places-8e88c183600f.json",
+   "sha256": "8e88c183600ff872e2610169ccce49099998309237d92db140f46d9ddc2974a1",
+   "bytes": 2926926,
+   "rows": 17903
   }
  },
  "counts": {
-  "places": 17869,
+  "places": 17903,
   "files": 6,
-  "bytes": 4817657,
-  "restaurants": 16994
+  "bytes": 4825580,
+  "restaurants": 17019
  },
  "previous": {
-  "version": "2026-10-26.1",
+  "version": "2026-11-03.1",
   "files": {
    "detail-eastern-arizona": "detail-eastern-arizona-b3d399b73e04.json",
    "detail-northern-arizona": "detail-northern-arizona-276ab599470a.json",
    "detail-phoenix-central-arizona": "detail-phoenix-central-arizona-572a7aef7218.json",
    "detail-tucson-southern-arizona": "detail-tucson-southern-arizona-15c5a7121807.json",
    "detail-western-arizona": "detail-western-arizona-ee5c1b9cbfd6.json",
-   "places": "places-a7c55efca38f.json"
+   "places": "places-927c678f1359.json"
   }
  }
 }

@@ -39,12 +39,16 @@ Products:
 ```bash
 .venv/bin/python pipeline/fetch_overture.py && .venv/bin/python pipeline/fetch_extras.py      # Overture 2026-10-21.0 places, outlines, address points
 .venv/bin/python pipeline/fetch_official.py && .venv/bin/python pipeline/fetch_pinal.py       # Maricopa permits, Tucson licenses; Pinal (resumable, ~1 h)
-cd pipeline && ../.venv/bin/python listings.py && ../.venv/bin/python geocode_official.py && ../.venv/bin/python calibrate.py
+cd pipeline && ../.venv/bin/python listings.py && ../.venv/bin/python geocode_official.py && ../.venv/bin/python geocode_census.py && ../.venv/bin/python calibrate.py
 ../.venv/bin/python arizona.py && AZ_APP=1 ../.venv/bin/python arizona.py && cd ..              # web: site/arizona.json; app: data/app/
 .venv/bin/python scripts/make-leaderboard.py
 cp data/app/places.json data/app/detail-*.json ArizonaEats/Resources/
 ```
 Mohave PDFs are downloaded by hand-run curl into `data/raw/official/mohave/` (see 12-sources); `official.py` parses and caches them.
+`geocode_census.py` must follow `geocode_official.py`: `geocode_official.py` rebuilds `data/az/official.pkl` from scratch, and
+`geocode_census.py` is the step that applies the saved Census geocoder results (`data/az/geocode_census.json`: the addresses the
+address points can't place, mostly Mohave's "HWY 95"). Without it about 15% of Mohave's rated places drop out (the first refresh
+of 2026-11-16 did). It asks the Census geocoder only about addresses it hasn't seen.
 
 ## Machine
 Simulator "AZ Eats 6.9" (iPhone 17 Pro Max, iOS 27.0), udid in `.simulators`; shut it down after use. Build with
